@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-01T06:37:12.160814+00:00",
-  "generated_at_central": "2026-12-01T00:37:12.160814-06:00",
-  "price": 1704.1,
+  "generated_at_utc": "2026-12-02T07:37:09.882424+00:00",
+  "generated_at_central": "2026-12-02T01:37:09.882424-06:00",
+  "price": 1663.2,
   "config": {
     "range_days": 60,
     "volume_bin_pct": 0.0025,
@@ -33,7 +33,7 @@
       "price_low": 1536.0,
       "price_high": 1536.0,
       "type": "support",
-      "distance_pct": -9.86444457484889,
+      "distance_pct": -7.647907647907651,
       "strength": 3,
       "is_flip": false
     },
@@ -42,7 +42,7 @@
       "price_low": 1602.4,
       "price_high": 1602.4,
       "type": "support",
-      "distance_pct": -5.967959626782456,
+      "distance_pct": -3.655603655603653,
       "strength": 1,
       "is_flip": false
     },
@@ -51,17 +51,17 @@
       "price_low": 1643.7755,
       "price_high": 1654.54,
       "type": "support",
-      "distance_pct": -3.2241212370166106,
+      "distance_pct": -0.8442911255411372,
       "strength": 2,
       "is_flip": false
     },
     {
-      "name": "POC (60d)",
-      "price_low": 1665.937625,
-      "price_high": 1665.937625,
-      "type": "support",
-      "distance_pct": -2.239444574848887,
-      "strength": 1,
+      "name": "Current month open + POC (60d)",
+      "price_low": 1663.48,
+      "price_high": 1666.977,
+      "type": "resistance",
+      "distance_pct": 0.1219636844636918,
+      "strength": 2,
       "is_flip": false
     },
     {
@@ -69,7 +69,7 @@
       "price_low": 1744.56,
       "price_high": 1744.56,
       "type": "resistance",
-      "distance_pct": 2.374273810222407,
+      "distance_pct": 4.891774891774885,
       "strength": 1,
       "is_flip": true
     },
@@ -78,16 +78,16 @@
       "price_low": 1843.93,
       "price_high": 1843.93,
       "type": "resistance",
-      "distance_pct": 8.205504371809177,
+      "distance_pct": 10.866402116402117,
       "strength": 1,
       "is_flip": false
     },
     {
       "name": "VAH (60d)",
-      "price_low": 2396.5705,
-      "price_high": 2396.5705,
+      "price_low": 2375.916,
+      "price_high": 2375.916,
       "type": "resistance",
-      "distance_pct": 40.635555425151104,
+      "distance_pct": 42.852092352092356,
       "strength": 1,
       "is_flip": false
     },
@@ -96,16 +96,16 @@
       "price_low": 2447.27,
       "price_high": 2447.27,
       "type": "resistance",
-      "distance_pct": 43.610703597206744,
+      "distance_pct": 47.14225589225588,
       "strength": 1,
       "is_flip": false
     },
     {
       "name": "Range high (60d)",
-      "price_low": 2776.46,
-      "price_high": 2776.46,
+      "price_low": 2738.82,
+      "price_high": 2738.82,
       "type": "resistance",
-      "distance_pct": 62.928231911272825,
+      "distance_pct": 64.67171717171718,
       "strength": 1,
       "is_flip": false
     }
@@ -122,868 +122,814 @@
   "liquidation_estimate": [
     {
       "price_low": 1536.0,
-      "price_high": 1540.26025,
-      "long_intensity": 0.4692327600990657,
+      "price_high": 1540.158,
+      "long_intensity": 0.45011169704992376,
       "short_intensity": 0.0
     },
     {
-      "price_low": 1540.26025,
-      "price_high": 1544.5205,
-      "long_intensity": 0.24637301816205545,
+      "price_low": 1540.158,
+      "price_high": 1544.316,
+      "long_intensity": 0.2283206754890033,
       "short_intensity": 0.0
     },
     {
-      "price_low": 1544.5205,
-      "price_high": 1548.78075,
-      "long_intensity": 0.2924798018769562,
+      "price_low": 1544.316,
+      "price_high": 1548.474,
+      "long_intensity": 0.34908786808906617,
       "short_intensity": 0.0
     },
     {
-      "price_low": 1548.78075,
-      "price_high": 1553.041,
-      "long_intensity": 0.46303337791134314,
+      "price_low": 1548.474,
+      "price_high": 1552.632,
+      "long_intensity": 0.3212686437791079,
       "short_intensity": 0.0
     },
     {
-      "price_low": 1553.041,
-      "price_high": 1557.30125,
-      "long_intensity": 0.36781713546130224,
-      "short_intensity": 0.008063907361936904
+      "price_low": 1552.632,
+      "price_high": 1556.79,
+      "long_intensity": 0.4585148415582345,
+      "short_intensity": 0.0070013923957308625
     },
     {
-      "price_low": 1557.30125,
-      "price_high": 1561.5615,
-      "long_intensity": 0.42078904590533145,
-      "short_intensity": 0.008063907361936904
+      "price_low": 1556.79,
+      "price_high": 1560.948,
+      "long_intensity": 0.3469043389618044,
+      "short_intensity": 0.0070013923957308625
     },
     {
-      "price_low": 1561.5615,
-      "price_high": 1565.82175,
-      "long_intensity": 0.464714282244237,
-      "short_intensity": 0.008063907361936904
+      "price_low": 1560.948,
+      "price_high": 1565.106,
+      "long_intensity": 0.34893088315853343,
+      "short_intensity": 0.0070013923957308625
     },
     {
-      "price_low": 1565.82175,
-      "price_high": 1570.082,
-      "long_intensity": 0.4334322918638212,
-      "short_intensity": 0.023530532753779657
+      "price_low": 1565.106,
+      "price_high": 1569.264,
+      "long_intensity": 0.3772841457684031,
+      "short_intensity": 0.014002784791461725
     },
     {
-      "price_low": 1570.082,
-      "price_high": 1574.34225,
-      "long_intensity": 0.46525139538001525,
-      "short_intensity": 0.023530532753779657
+      "price_low": 1569.264,
+      "price_high": 1573.422,
+      "long_intensity": 0.40002217118805977,
+      "short_intensity": 0.021029480687218927
     },
     {
-      "price_low": 1574.34225,
-      "price_high": 1578.6025,
-      "long_intensity": 0.5159730712729548,
-      "short_intensity": 0.023530532753779657
+      "price_low": 1573.422,
+      "price_high": 1577.58,
+      "long_intensity": 0.4537759202720349,
+      "short_intensity": 0.021029480687218927
     },
     {
-      "price_low": 1578.6025,
-      "price_high": 1582.86275,
-      "long_intensity": 0.5406303565299192,
-      "short_intensity": 0.030933250783685504
+      "price_low": 1577.58,
+      "price_high": 1581.738,
+      "long_intensity": 0.5065999124630483,
+      "short_intensity": 0.021029480687218927
     },
     {
-      "price_low": 1582.86275,
-      "price_high": 1587.123,
-      "long_intensity": 0.8603520685622396,
-      "short_intensity": 0.030933250783685504
+      "price_low": 1581.738,
+      "price_high": 1585.896,
+      "long_intensity": 0.5312997727679785,
+      "short_intensity": 0.028056176582976124
     },
     {
-      "price_low": 1587.123,
-      "price_high": 1591.38325,
-      "long_intensity": 0.7910801673021425,
-      "short_intensity": 0.030933250783685504
+      "price_low": 1585.896,
+      "price_high": 1590.054,
+      "long_intensity": 0.5568588235677382,
+      "short_intensity": 0.028056176582976124
     },
     {
-      "price_low": 1591.38325,
-      "price_high": 1595.6435,
-      "long_intensity": 0.5971950936174154,
-      "short_intensity": 0.054045675091308615
+      "price_low": 1590.054,
+      "price_high": 1594.212,
+      "long_intensity": 0.6911389697413938,
+      "short_intensity": 0.014028088291488062
     },
     {
-      "price_low": 1595.6435,
-      "price_high": 1599.90375,
-      "long_intensity": 0.6629408667448985,
-      "short_intensity": 0.062109582453245514
+      "price_low": 1594.212,
+      "price_high": 1598.37,
+      "long_intensity": 0.5659099936393706,
+      "short_intensity": 0.04883994798474311
     },
     {
-      "price_low": 1599.90375,
-      "price_high": 1604.164,
-      "long_intensity": 0.6860724457620585,
-      "short_intensity": 0.08629644445151735
+      "price_low": 1598.37,
+      "price_high": 1602.528,
+      "long_intensity": 0.6150853157383557,
+      "short_intensity": 0.07577880000565633
     },
     {
-      "price_low": 1604.164,
-      "price_high": 1608.42425,
-      "long_intensity": 0.6962652951374201,
-      "short_intensity": 0.10134496139720356
+      "price_low": 1602.528,
+      "price_high": 1606.686,
+      "long_intensity": 0.6381545763522473,
+      "short_intensity": 0.07577880000565633
     },
     {
-      "price_low": 1608.42425,
-      "price_high": 1612.6845,
-      "long_intensity": 0.7380297046112453,
-      "short_intensity": 0.10940886875914045
+      "price_low": 1606.686,
+      "price_high": 1610.844,
+      "long_intensity": 0.6603164458996589,
+      "short_intensity": 0.07577880000565633
     },
     {
-      "price_low": 1612.6845,
-      "price_high": 1616.94475,
-      "long_intensity": 0.7857593603085855,
-      "short_intensity": 0.14099844878731813
+      "price_low": 1610.844,
+      "price_high": 1615.002,
+      "long_intensity": 0.7193901581319636,
+      "short_intensity": 0.09656257140742333
     },
     {
-      "price_low": 1616.94475,
-      "price_high": 1621.205,
-      "long_intensity": 0.8209182187311774,
-      "short_intensity": 0.14888690968353124
+      "price_low": 1615.002,
+      "price_high": 1619.16,
+      "long_intensity": 0.752953248659776,
+      "short_intensity": 0.1306203993963175
     },
     {
-      "price_low": 1621.205,
-      "price_high": 1625.46525,
-      "long_intensity": 0.7863382209727241,
-      "short_intensity": 0.1561582333456634
+      "price_low": 1619.16,
+      "price_high": 1623.318,
+      "long_intensity": 0.7756340505170075,
+      "short_intensity": 0.1306203993963175
     },
     {
-      "price_low": 1625.46525,
-      "price_high": 1629.7255,
+      "price_low": 1623.318,
+      "price_high": 1627.476,
+      "long_intensity": 0.7607730543627704,
+      "short_intensity": 0.13715911324003008
+    },
+    {
+      "price_low": 1627.476,
+      "price_high": 1631.634,
       "long_intensity": 1.0,
-      "short_intensity": 0.09339232164792571
+      "short_intensity": 0.1425259689326282
     },
     {
-      "price_low": 1629.7255,
-      "price_high": 1633.98575,
-      "long_intensity": 0.8789870553286658,
-      "short_intensity": 0.17936501900836038
+      "price_low": 1631.634,
+      "price_high": 1635.792,
+      "long_intensity": 0.8418794723416941,
+      "short_intensity": 0.17965739799664104
     },
     {
-      "price_low": 1633.98575,
-      "price_high": 1638.246,
-      "long_intensity": 0.8237376415401997,
-      "short_intensity": 0.22099840628193956
+      "price_low": 1635.792,
+      "price_high": 1639.95,
+      "long_intensity": 0.7840240412518422,
+      "short_intensity": 0.1942992185424637
     },
     {
-      "price_low": 1638.246,
-      "price_high": 1642.50625,
-      "long_intensity": 0.7480909969294024,
-      "short_intensity": 0.26624134913244196
+      "price_low": 1639.95,
+      "price_high": 1644.108,
+      "long_intensity": 0.7264018522202801,
+      "short_intensity": 0.23498378582249185
     },
     {
-      "price_low": 1642.50625,
-      "price_high": 1646.7665,
-      "long_intensity": 0.7325238640476831,
-      "short_intensity": 0.2725364265788682
+      "price_low": 1644.108,
+      "price_high": 1648.266,
+      "long_intensity": 0.8889183124408031,
+      "short_intensity": 0.26413411682150767
     },
     {
-      "price_low": 1646.7665,
-      "price_high": 1651.02675,
-      "long_intensity": 0.7769143705149133,
-      "short_intensity": 0.31576150619700505
+      "price_low": 1648.266,
+      "price_high": 1652.424,
+      "long_intensity": 0.756829645972246,
+      "short_intensity": 0.29368078454031843
     },
     {
-      "price_low": 1651.02675,
-      "price_high": 1655.287,
-      "long_intensity": 0.7251344110173245,
-      "short_intensity": 0.3701491320057915
+      "price_low": 1652.424,
+      "price_high": 1656.582,
+      "long_intensity": 0.6586580202058748,
+      "short_intensity": 0.3283251957607801
     },
     {
-      "price_low": 1655.287,
-      "price_high": 1659.54725,
-      "long_intensity": 0.5475797808075632,
-      "short_intensity": 0.41346088581896623
+      "price_low": 1656.582,
+      "price_high": 1660.74,
+      "long_intensity": 0.5783505326584062,
+      "short_intensity": 0.3692255038748216
     },
     {
-      "price_low": 1659.54725,
-      "price_high": 1663.8075,
-      "long_intensity": 0.5611153942359265,
-      "short_intensity": 0.4444703278149007
+      "price_low": 1660.74,
+      "price_high": 1664.8980000000001,
+      "long_intensity": 0.5798624746411144,
+      "short_intensity": 0.4264414601755928
     },
     {
-      "price_low": 1663.8075,
-      "price_high": 1668.06775,
-      "long_intensity": 0.5761342807458731,
-      "short_intensity": 0.4833530737168889
+      "price_low": 1664.8980000000001,
+      "price_high": 1669.056,
+      "long_intensity": 0.5776180037175236,
+      "short_intensity": 0.4332684285837863
     },
     {
-      "price_low": 1668.06775,
-      "price_high": 1672.328,
-      "long_intensity": 0.5273356649028713,
-      "short_intensity": 0.5028063428900281
+      "price_low": 1669.056,
+      "price_high": 1673.214,
+      "long_intensity": 0.5116077808941013,
+      "short_intensity": 0.46956554257844446
     },
     {
-      "price_low": 1672.328,
-      "price_high": 1676.58825,
-      "long_intensity": 0.4489724036675368,
-      "short_intensity": 0.5164595647606476
+      "price_low": 1673.214,
+      "price_high": 1677.372,
+      "long_intensity": 0.46363050722947785,
+      "short_intensity": 0.4059020766059324
     },
     {
-      "price_low": 1676.58825,
-      "price_high": 1680.8485,
-      "long_intensity": 0.4643233625996743,
-      "short_intensity": 0.5489707429251309
+      "price_low": 1677.372,
+      "price_high": 1681.53,
+      "long_intensity": 0.47856113162120667,
+      "short_intensity": 0.531924855133624
     },
     {
-      "price_low": 1680.8485,
-      "price_high": 1685.10875,
-      "long_intensity": 0.492515230889956,
-      "short_intensity": 0.6588977764604709
+      "price_low": 1681.53,
+      "price_high": 1685.688,
+      "long_intensity": 0.49231679441305176,
+      "short_intensity": 0.5889093233952974
     },
     {
-      "price_low": 1685.10875,
-      "price_high": 1689.369,
-      "long_intensity": 0.6116606609492142,
-      "short_intensity": 0.6410905151450835
+      "price_low": 1685.688,
+      "price_high": 1689.846,
+      "long_intensity": 0.44489443140011176,
+      "short_intensity": 0.5920227821452506
     },
     {
-      "price_low": 1689.369,
-      "price_high": 1693.62925,
-      "long_intensity": 0.46969079058315544,
-      "short_intensity": 0.5866269147848662
+      "price_low": 1689.846,
+      "price_high": 1694.004,
+      "long_intensity": 0.4298897958752097,
+      "short_intensity": 0.5677193528914074
     },
     {
-      "price_low": 1693.62925,
-      "price_high": 1697.8895,
-      "long_intensity": 0.48585574236270584,
-      "short_intensity": 0.5865333722778356
+      "price_low": 1694.004,
+      "price_high": 1698.162,
+      "long_intensity": 0.4407316697647167,
+      "short_intensity": 0.5878884100983083
     },
     {
-      "price_low": 1697.8895,
-      "price_high": 1702.14975,
-      "long_intensity": 0.4978741682088937,
-      "short_intensity": 0.642584562197062
+      "price_low": 1698.162,
+      "price_high": 1702.32,
+      "long_intensity": 0.4505577437081651,
+      "short_intensity": 0.6149303236164458
     },
     {
-      "price_low": 1702.14975,
-      "price_high": 1706.41,
-      "long_intensity": 0.5337869437061217,
-      "short_intensity": 0.6689358537587415
+      "price_low": 1702.32,
+      "price_high": 1706.478,
+      "long_intensity": 0.4750153006832241,
+      "short_intensity": 0.6008792570359548
     },
     {
-      "price_low": 1706.41,
-      "price_high": 1710.6702500000001,
-      "long_intensity": 0.47880759102650333,
-      "short_intensity": 0.5582650610612202
+      "price_low": 1706.478,
+      "price_high": 1710.636,
+      "long_intensity": 0.42895225897646994,
+      "short_intensity": 0.5846404874774144
     },
     {
-      "price_low": 1710.6702500000001,
-      "price_high": 1714.9305,
-      "long_intensity": 0.5092250071273866,
-      "short_intensity": 0.6375229175999941
+      "price_low": 1710.636,
+      "price_high": 1714.794,
+      "long_intensity": 0.43578291563932775,
+      "short_intensity": 0.6412418481012534
     },
     {
-      "price_low": 1714.9305,
-      "price_high": 1719.19075,
-      "long_intensity": 0.5377643852379248,
-      "short_intensity": 0.36089791443034097
+      "price_low": 1714.794,
+      "price_high": 1718.952,
+      "long_intensity": 0.47205716598045655,
+      "short_intensity": 0.6353148135235477
     },
     {
-      "price_low": 1719.19075,
-      "price_high": 1723.451,
-      "long_intensity": 0.5127072606401384,
-      "short_intensity": 0.6201076412027049
+      "price_low": 1718.952,
+      "price_high": 1723.1100000000001,
+      "long_intensity": 0.449830432568805,
+      "short_intensity": 0.6187002749348282
     },
     {
-      "price_low": 1723.451,
-      "price_high": 1727.71125,
-      "long_intensity": 0.5342422127367533,
-      "short_intensity": 0.5358901924076594
+      "price_low": 1723.1100000000001,
+      "price_high": 1727.268,
+      "long_intensity": 0.4679301452730248,
+      "short_intensity": 0.5564282314754971
     },
     {
-      "price_low": 1727.71125,
-      "price_high": 1731.9715,
-      "long_intensity": 0.5691190517803184,
-      "short_intensity": 0.5319260988694337
+      "price_low": 1727.268,
+      "price_high": 1731.426,
+      "long_intensity": 0.47403485131602635,
+      "short_intensity": 0.5638784646940214
     },
     {
-      "price_low": 1731.9715,
-      "price_high": 1736.23175,
-      "long_intensity": 0.5927126294490198,
-      "short_intensity": 0.6088734856880599
+      "price_low": 1731.426,
+      "price_high": 1735.584,
+      "long_intensity": 0.6508109310764945,
+      "short_intensity": 0.5960819135192068
     },
     {
-      "price_low": 1736.23175,
-      "price_high": 1740.492,
-      "long_intensity": 0.5757813805437412,
-      "short_intensity": 0.575048550992995
+      "price_low": 1735.584,
+      "price_high": 1739.742,
+      "long_intensity": 0.5143905848570818,
+      "short_intensity": 0.5585398283741434
     },
     {
-      "price_low": 1740.492,
-      "price_high": 1744.75225,
-      "long_intensity": 0.6259263763122015,
-      "short_intensity": 0.532032512131003
+      "price_low": 1739.742,
+      "price_high": 1743.9,
+      "long_intensity": 0.5563363036072475,
+      "short_intensity": 0.5358917168365656
     },
     {
-      "price_low": 1744.75225,
-      "price_high": 1749.0125,
-      "long_intensity": 0.5515393782978368,
-      "short_intensity": 0.5594279997185047
+      "price_low": 1743.9,
+      "price_high": 1748.058,
+      "long_intensity": 0.6652756025325229,
+      "short_intensity": 0.5420552947261744
     },
     {
-      "price_low": 1749.0125,
-      "price_high": 1753.27275,
-      "long_intensity": 0.5773969522849742,
-      "short_intensity": 0.5918118867598802
+      "price_low": 1748.058,
+      "price_high": 1752.216,
+      "long_intensity": 0.49926445634747685,
+      "short_intensity": 0.5831447512580324
     },
     {
-      "price_low": 1753.27275,
-      "price_high": 1757.533,
-      "long_intensity": 0.5093571514696971,
-      "short_intensity": 0.5168595314373482
+      "price_low": 1752.216,
+      "price_high": 1756.374,
+      "long_intensity": 0.4509138177413257,
+      "short_intensity": 0.5383592874877109
     },
     {
-      "price_low": 1757.533,
-      "price_high": 1761.79325,
-      "long_intensity": 0.5233792437532213,
-      "short_intensity": 0.5076505010836718
+      "price_low": 1756.374,
+      "price_high": 1760.532,
+      "long_intensity": 0.46307335129159427,
+      "short_intensity": 0.5080660339434013
     },
     {
-      "price_low": 1761.79325,
-      "price_high": 1766.0535,
-      "long_intensity": 0.46513652498165187,
-      "short_intensity": 0.5341954149266098
+      "price_low": 1760.532,
+      "price_high": 1764.69,
+      "long_intensity": 0.3978553085279825,
+      "short_intensity": 0.4433446781542614
     },
     {
-      "price_low": 1766.0535,
-      "price_high": 1770.31375,
-      "long_intensity": 0.45572365918404656,
-      "short_intensity": 0.5685574957992716
+      "price_low": 1764.69,
+      "price_high": 1768.848,
+      "long_intensity": 0.3930518703874148,
+      "short_intensity": 0.5312320899993204
     },
     {
-      "price_low": 1770.31375,
-      "price_high": 1774.574,
-      "long_intensity": 0.6098055339791487,
-      "short_intensity": 0.5122910533140318
+      "price_low": 1768.848,
+      "price_high": 1773.006,
+      "long_intensity": 0.3661744226490432,
+      "short_intensity": 0.48871947893003365
     },
     {
-      "price_low": 1774.574,
-      "price_high": 1778.8342499999999,
-      "long_intensity": 0.4304455221620284,
-      "short_intensity": 0.5261028145456719
+      "price_low": 1773.006,
+      "price_high": 1777.164,
+      "long_intensity": 0.36557092267990415,
+      "short_intensity": 0.46565464520622624
     },
     {
-      "price_low": 1778.8342499999999,
-      "price_high": 1783.0945,
-      "long_intensity": 0.45421047224696665,
-      "short_intensity": 0.5832394090994023
+      "price_low": 1777.164,
+      "price_high": 1781.3220000000001,
+      "long_intensity": 0.39722836161345765,
+      "short_intensity": 0.5010415414900491
     },
     {
-      "price_low": 1783.0945,
-      "price_high": 1787.35475,
-      "long_intensity": 0.45121959524644606,
-      "short_intensity": 0.6516165421235112
+      "price_low": 1781.3220000000001,
+      "price_high": 1785.48,
+      "long_intensity": 0.38050440639506605,
+      "short_intensity": 0.4119420525491623
     },
     {
-      "price_low": 1787.35475,
-      "price_high": 1791.615,
-      "long_intensity": 0.40919463177542464,
-      "short_intensity": 0.6069191221033446
+      "price_low": 1785.48,
+      "price_high": 1789.638,
+      "long_intensity": 0.37616129090101713,
+      "short_intensity": 0.5612436215088615
     },
     {
-      "price_low": 1791.615,
-      "price_high": 1795.87525,
-      "long_intensity": 0.40262273292211176,
-      "short_intensity": 0.5893326677781924
+      "price_low": 1789.638,
+      "price_high": 1793.796,
+      "long_intensity": 0.3535448754944513,
+      "short_intensity": 0.5410424625335527
     },
     {
-      "price_low": 1795.87525,
-      "price_high": 1800.1354999999999,
-      "long_intensity": 0.37906589240580996,
-      "short_intensity": 0.6257171044620177
+      "price_low": 1793.796,
+      "price_high": 1797.954,
+      "long_intensity": 0.35984092815730845,
+      "short_intensity": 0.5314694232992598
     },
     {
-      "price_low": 1800.1354999999999,
-      "price_high": 1804.3957500000001,
-      "long_intensity": 0.33086300448358885,
-      "short_intensity": 0.49737038915030024
+      "price_low": 1797.954,
+      "price_high": 1802.112,
+      "long_intensity": 0.3128841433889748,
+      "short_intensity": 0.570570624363895
     },
     {
-      "price_low": 1804.3957500000001,
-      "price_high": 1808.656,
-      "long_intensity": 0.3266514694197582,
-      "short_intensity": 0.6384867523669958
+      "price_low": 1802.112,
+      "price_high": 1806.27,
+      "long_intensity": 0.2833283767381478,
+      "short_intensity": 0.4691513088054093
     },
     {
-      "price_low": 1808.656,
-      "price_high": 1812.91625,
-      "long_intensity": 0.2950872818588039,
-      "short_intensity": 0.6948127190935506
+      "price_low": 1806.27,
+      "price_high": 1810.4279999999999,
+      "long_intensity": 0.2763627608972126,
+      "short_intensity": 0.38468438603425326
     },
     {
-      "price_low": 1812.91625,
-      "price_high": 1817.1765,
-      "long_intensity": 0.2963382231690756,
-      "short_intensity": 0.7351055040854113
+      "price_low": 1810.4279999999999,
+      "price_high": 1814.586,
+      "long_intensity": 0.2596963853236615,
+      "short_intensity": 0.6394067980305482
     },
     {
-      "price_low": 1817.1765,
-      "price_high": 1821.43675,
-      "long_intensity": 0.30583743546644204,
-      "short_intensity": 0.7874802749138105
+      "price_low": 1814.586,
+      "price_high": 1818.7440000000001,
+      "long_intensity": 0.3134732036308094,
+      "short_intensity": 0.6551521777502468
     },
     {
-      "price_low": 1821.43675,
-      "price_high": 1825.6970000000001,
-      "long_intensity": 0.16370787181317137,
-      "short_intensity": 0.722055697293036
+      "price_low": 1818.7440000000001,
+      "price_high": 1822.902,
+      "long_intensity": 0.19015504901847605,
+      "short_intensity": 0.7036713555126677
     },
     {
-      "price_low": 1825.6970000000001,
-      "price_high": 1829.95725,
-      "long_intensity": 0.1385660527816595,
-      "short_intensity": 0.6102414730055933
+      "price_low": 1822.902,
+      "price_high": 1827.06,
+      "long_intensity": 0.1455403153044611,
+      "short_intensity": 0.6879792980962111
     },
     {
-      "price_low": 1829.95725,
-      "price_high": 1834.2175,
-      "long_intensity": 0.13537716124821475,
-      "short_intensity": 0.7956658974775371
+      "price_low": 1827.06,
+      "price_high": 1831.218,
+      "long_intensity": 0.11304612270928446,
+      "short_intensity": 0.6814733514625034
     },
     {
-      "price_low": 1834.2175,
-      "price_high": 1838.47775,
-      "long_intensity": 0.15834005550162428,
-      "short_intensity": 0.791590216212594
+      "price_low": 1831.218,
+      "price_high": 1835.376,
+      "long_intensity": 0.12173746617636406,
+      "short_intensity": 0.7186440650267099
     },
     {
-      "price_low": 1838.47775,
-      "price_high": 1842.738,
-      "long_intensity": 0.19215973796190272,
-      "short_intensity": 0.723888852925907
+      "price_low": 1835.376,
+      "price_high": 1839.534,
+      "long_intensity": 0.14206010595772076,
+      "short_intensity": 0.6993570509955075
     },
     {
-      "price_low": 1842.738,
-      "price_high": 1846.99825,
-      "long_intensity": 0.16967405241184746,
-      "short_intensity": 0.5139164586383947
+      "price_low": 1839.534,
+      "price_high": 1843.692,
+      "long_intensity": 0.17247234397218725,
+      "short_intensity": 0.6610686350382479
     },
     {
-      "price_low": 1846.99825,
-      "price_high": 1851.2585,
-      "long_intensity": 0.17630518268471607,
-      "short_intensity": 0.5149969412946702
+      "price_low": 1843.692,
+      "price_high": 1847.85,
+      "long_intensity": 0.21469706400376956,
+      "short_intensity": 0.665970977140822
     },
     {
-      "price_low": 1851.2585,
-      "price_high": 1855.51875,
-      "long_intensity": 0.17812942975755688,
-      "short_intensity": 0.6607732033961802
+      "price_low": 1847.85,
+      "price_high": 1852.008,
+      "long_intensity": 0.1520167184467569,
+      "short_intensity": 0.6707072927429979
     },
     {
-      "price_low": 1855.51875,
-      "price_high": 1859.779,
-      "long_intensity": 0.23484160174184984,
-      "short_intensity": 0.6336838574867094
+      "price_low": 1852.008,
+      "price_high": 1856.1660000000002,
+      "long_intensity": 0.2290024307697498,
+      "short_intensity": 0.4001495123986995
     },
     {
-      "price_low": 1859.779,
-      "price_high": 1864.03925,
-      "long_intensity": 0.17060637441877283,
-      "short_intensity": 0.5350565554960247
+      "price_low": 1856.1660000000002,
+      "price_high": 1860.324,
+      "long_intensity": 0.15624555726986808,
+      "short_intensity": 0.5718414568603357
     },
     {
-      "price_low": 1864.03925,
-      "price_high": 1868.2995,
-      "long_intensity": 0.1660325130800544,
-      "short_intensity": 0.5299116686051556
+      "price_low": 1860.324,
+      "price_high": 1864.482,
+      "long_intensity": 0.1529149492446944,
+      "short_intensity": 0.5167489029601039
     },
     {
-      "price_low": 1868.2995,
-      "price_high": 1872.55975,
-      "long_intensity": 0.17846854229929618,
-      "short_intensity": 0.513995870208179
+      "price_low": 1864.482,
+      "price_high": 1868.64,
+      "long_intensity": 0.14880191950700694,
+      "short_intensity": 0.5143549281161899
     },
     {
-      "price_low": 1872.55975,
-      "price_high": 1876.82,
-      "long_intensity": 0.18333929640632815,
-      "short_intensity": 0.4832675432004478
+      "price_low": 1868.64,
+      "price_high": 1872.798,
+      "long_intensity": 0.15228595667589348,
+      "short_intensity": 0.5011380373753477
     },
     {
-      "price_low": 1876.82,
-      "price_high": 1881.08025,
-      "long_intensity": 0.19983034230334276,
-      "short_intensity": 0.4006117801638601
+      "price_low": 1872.798,
+      "price_high": 1876.9560000000001,
+      "long_intensity": 0.1647162920492825,
+      "short_intensity": 0.42901202808496136
     },
     {
-      "price_low": 1881.08025,
-      "price_high": 1885.3405,
-      "long_intensity": 0.17701194315604735,
-      "short_intensity": 0.41452236234602263
+      "price_low": 1876.9560000000001,
+      "price_high": 1881.114,
+      "long_intensity": 0.16207792438297633,
+      "short_intensity": 0.38620467864399366
     },
     {
-      "price_low": 1885.3405,
-      "price_high": 1889.60075,
-      "long_intensity": 0.18384177547140318,
-      "short_intensity": 0.4104541291932581
+      "price_low": 1881.114,
+      "price_high": 1885.272,
+      "long_intensity": 0.15859388721408976,
+      "short_intensity": 0.3677757753308144
     },
     {
-      "price_low": 1889.60075,
-      "price_high": 1893.8609999999999,
-      "long_intensity": 0.18949214070316098,
-      "short_intensity": 0.4044042515572517
+      "price_low": 1885.272,
+      "price_high": 1889.43,
+      "long_intensity": 0.15421319599629005,
+      "short_intensity": 0.37717155533814123
     },
     {
-      "price_low": 1893.8609999999999,
-      "price_high": 1898.1212500000001,
-      "long_intensity": 0.29405199193067977,
-      "short_intensity": 0.2474319173128592
+      "price_low": 1889.43,
+      "price_high": 1893.588,
+      "long_intensity": 0.19364110802917803,
+      "short_intensity": 0.17612992411130976
     },
     {
-      "price_low": 1898.1212500000001,
-      "price_high": 1902.3815,
-      "long_intensity": 0.2041896804760211,
-      "short_intensity": 0.36206414299917006
+      "price_low": 1893.588,
+      "price_high": 1897.746,
+      "long_intensity": 0.16944570763871605,
+      "short_intensity": 0.3481862786881865
     },
     {
-      "price_low": 1902.3815,
-      "price_high": 1906.64175,
-      "long_intensity": 0.24039878733771144,
-      "short_intensity": 0.35365979158059974
+      "price_low": 1897.746,
+      "price_high": 1901.904,
+      "long_intensity": 0.16245795827625673,
+      "short_intensity": 0.20057667521665887
     },
     {
-      "price_low": 1906.64175,
-      "price_high": 1910.902,
-      "long_intensity": 0.22671130443437615,
-      "short_intensity": 0.3365068441001851
+      "price_low": 1901.904,
+      "price_high": 1906.062,
+      "long_intensity": 0.2005496291202542,
+      "short_intensity": 0.3138494360287067
     },
     {
-      "price_low": 1910.902,
-      "price_high": 1915.16225,
-      "long_intensity": 0.21532241495369667,
-      "short_intensity": 0.2738104806352088
+      "price_low": 1906.062,
+      "price_high": 1910.22,
+      "long_intensity": 0.21089134696353873,
+      "short_intensity": 0.3155509716702606
     },
     {
-      "price_low": 1915.16225,
-      "price_high": 1919.4225000000001,
-      "long_intensity": 0.21693170516894678,
-      "short_intensity": 0.26177181046959697
+      "price_low": 1910.22,
+      "price_high": 1914.3780000000002,
+      "long_intensity": 0.1947699158114797,
+      "short_intensity": 0.26216753822095445
     },
     {
-      "price_low": 1919.4225000000001,
-      "price_high": 1923.68275,
-      "long_intensity": 0.19607678514152893,
-      "short_intensity": 0.25098714558565843
+      "price_low": 1914.3780000000002,
+      "price_high": 1918.536,
+      "long_intensity": 0.19486505258113404,
+      "short_intensity": 0.24466335794702787
     },
     {
-      "price_low": 1923.68275,
-      "price_high": 1927.943,
-      "long_intensity": 0.1923849253835915,
-      "short_intensity": 0.27325626254617036
+      "price_low": 1918.536,
+      "price_high": 1922.694,
+      "long_intensity": 0.17184472227581327,
+      "short_intensity": 0.22509667971772906
     },
     {
-      "price_low": 1927.943,
-      "price_high": 1932.20325,
-      "long_intensity": 0.17436490563004337,
-      "short_intensity": 0.2662520411786411
+      "price_low": 1922.694,
+      "price_high": 1926.852,
+      "long_intensity": 0.17098072437761763,
+      "short_intensity": 0.23692425855195134
     },
     {
-      "price_low": 1932.20325,
-      "price_high": 1936.4635,
-      "long_intensity": 0.18179814527101643,
-      "short_intensity": 0.20143465358867216
+      "price_low": 1926.852,
+      "price_high": 1931.01,
+      "long_intensity": 0.18699640794315597,
+      "short_intensity": 0.25183058540607994
     },
     {
-      "price_low": 1936.4635,
-      "price_high": 1940.72375,
-      "long_intensity": 0.12908865548393728,
-      "short_intensity": 0.2626209653440267
+      "price_low": 1931.01,
+      "price_high": 1935.1680000000001,
+      "long_intensity": 0.138829913826105,
+      "short_intensity": 0.23265026456211374
     },
     {
-      "price_low": 1940.72375,
-      "price_high": 1944.984,
-      "long_intensity": 0.1168975826541713,
-      "short_intensity": 0.11792805504020282
+      "price_low": 1935.1680000000001,
+      "price_high": 1939.326,
+      "long_intensity": 0.1287313904558369,
+      "short_intensity": 0.239755379217889
     },
     {
-      "price_low": 1944.984,
-      "price_high": 1949.24425,
-      "long_intensity": 0.09316828508202296,
-      "short_intensity": 0.2897848584413012
+      "price_low": 1939.326,
+      "price_high": 1943.484,
+      "long_intensity": 0.11561687575512679,
+      "short_intensity": 0.24507626158700094
     },
     {
-      "price_low": 1949.24425,
-      "price_high": 1953.5045,
-      "long_intensity": 0.0915940919390312,
-      "short_intensity": 0.2752236554003269
+      "price_low": 1943.484,
+      "price_high": 1947.642,
+      "long_intensity": 0.1265831421238963,
+      "short_intensity": 0.11004367419132806
     },
     {
-      "price_low": 1953.5045,
-      "price_high": 1957.76475,
-      "long_intensity": 0.10998790278403288,
-      "short_intensity": 0.3051288293528721
+      "price_low": 1947.642,
+      "price_high": 1951.8,
+      "long_intensity": 0.0730787148596776,
+      "short_intensity": 0.24217787594326204
     },
     {
-      "price_low": 1957.76475,
-      "price_high": 1962.025,
-      "long_intensity": 0.1464179056566495,
-      "short_intensity": 0.2837854266533334
+      "price_low": 1951.8,
+      "price_high": 1955.958,
+      "long_intensity": 0.10786807344464806,
+      "short_intensity": 0.26907000508069634
     },
     {
-      "price_low": 1962.025,
-      "price_high": 1966.28525,
-      "long_intensity": 0.16542831404594682,
-      "short_intensity": 0.31639111475300286
+      "price_low": 1955.958,
+      "price_high": 1960.116,
+      "long_intensity": 0.11825245971920964,
+      "short_intensity": 0.256217019605572
     },
     {
-      "price_low": 1966.28525,
-      "price_high": 1970.5455,
-      "long_intensity": 0.17222770798065953,
-      "short_intensity": 0.32292436938549507
+      "price_low": 1960.116,
+      "price_high": 1964.2740000000001,
+      "long_intensity": 0.1469065833627599,
+      "short_intensity": 0.2764484356938427
     },
     {
-      "price_low": 1970.5455,
-      "price_high": 1974.80575,
-      "long_intensity": 0.18961252494846928,
-      "short_intensity": 0.3338816142179418
+      "price_low": 1964.2740000000001,
+      "price_high": 1968.432,
+      "long_intensity": 0.1746852287729127,
+      "short_intensity": 0.2932823728967296
     },
     {
-      "price_low": 1974.80575,
-      "price_high": 1979.066,
-      "long_intensity": 0.17770958052867997,
-      "short_intensity": 0.3317381473282717
+      "price_low": 1968.432,
+      "price_high": 1972.5900000000001,
+      "long_intensity": 0.15334758316599761,
+      "short_intensity": 0.28166728748555203
     },
     {
-      "price_low": 1979.066,
-      "price_high": 1983.32625,
-      "long_intensity": 0.26938199341504504,
-      "short_intensity": 0.3304562075577632
+      "price_low": 1972.5900000000001,
+      "price_high": 1976.748,
+      "long_intensity": 0.15692512683799806,
+      "short_intensity": 0.2911301132837223
     },
     {
-      "price_low": 1983.32625,
-      "price_high": 1987.5865,
-      "long_intensity": 0.19844499408784808,
-      "short_intensity": 0.3118248620596704
+      "price_low": 1976.748,
+      "price_high": 1980.906,
+      "long_intensity": 0.15885225028871416,
+      "short_intensity": 0.27978666789667556
     },
     {
-      "price_low": 1987.5865,
-      "price_high": 1991.84675,
-      "long_intensity": 0.20981736643171198,
-      "short_intensity": 0.10819447635579629
+      "price_low": 1980.906,
+      "price_high": 1985.064,
+      "long_intensity": 0.1665320831868431,
+      "short_intensity": 0.28916420635641443
     },
     {
-      "price_low": 1991.84675,
-      "price_high": 1996.107,
-      "long_intensity": 0.30275892065389737,
-      "short_intensity": 0.3411717803709091
+      "price_low": 1985.064,
+      "price_high": 1989.222,
+      "long_intensity": 0.17153388980073594,
+      "short_intensity": 0.2718082767589162
     },
     {
-      "price_low": 1996.107,
-      "price_high": 2000.36725,
-      "long_intensity": 0.30512243514147663,
-      "short_intensity": 0.3128734910420179
+      "price_low": 1989.222,
+      "price_high": 1993.38,
+      "long_intensity": 0.1808024328647787,
+      "short_intensity": 0.11351786997022612
     },
     {
-      "price_low": 2000.36725,
-      "price_high": 2004.6275,
-      "long_intensity": 0.32465341200797787,
-      "short_intensity": 0.3227128798586805
+      "price_low": 1993.38,
+      "price_high": 1997.538,
+      "long_intensity": 0.22780835759615034,
+      "short_intensity": 0.27711264619427595
     },
     {
-      "price_low": 2004.6275,
-      "price_high": 2008.8877499999999,
-      "long_intensity": 0.35461463704709106,
-      "short_intensity": 0.3077103039705763
+      "price_low": 1997.538,
+      "price_high": 2001.696,
+      "long_intensity": 0.2612919354895399,
+      "short_intensity": 0.22273900724818527
     },
     {
-      "price_low": 2008.8877499999999,
-      "price_high": 2013.1480000000001,
-      "long_intensity": 0.6186739220877572,
-      "short_intensity": 0.2788635627451097
+      "price_low": 2001.696,
+      "price_high": 2005.854,
+      "long_intensity": 0.46579399090882084,
+      "short_intensity": 0.2675224681157897
     },
     {
-      "price_low": 2013.1480000000001,
-      "price_high": 2017.40825,
-      "long_intensity": 0.39374832376350777,
-      "short_intensity": 0.2544325563910686
+      "price_low": 2005.854,
+      "price_high": 2010.0120000000002,
+      "long_intensity": 0.3305928311897152,
+      "short_intensity": 0.26506246553421237
     },
     {
-      "price_low": 2017.40825,
-      "price_high": 2021.6685,
-      "long_intensity": 0.40531987472776787,
-      "short_intensity": 0.23879112038371814
+      "price_low": 2010.0120000000002,
+      "price_high": 2014.17,
+      "long_intensity": 0.34978013976002353,
+      "short_intensity": 0.24580593709878662
     },
     {
-      "price_low": 2021.6685,
-      "price_high": 2025.92875,
-      "long_intensity": 0.32755388300921534,
-      "short_intensity": 0.20021944528112523
+      "price_low": 2014.17,
+      "price_high": 2018.328,
+      "long_intensity": 0.34331670767574973,
+      "short_intensity": 0.21883684649807628
     },
     {
-      "price_low": 2025.92875,
-      "price_high": 2030.189,
-      "long_intensity": 0.3145044205766592,
-      "short_intensity": 0.18101816738075852
+      "price_low": 2018.328,
+      "price_high": 2022.486,
+      "long_intensity": 0.3613753862907034,
+      "short_intensity": 0.18023904964866297
     },
     {
-      "price_low": 2030.189,
-      "price_high": 2034.4492500000001,
-      "long_intensity": 0.3058588410956632,
-      "short_intensity": 0.17139863623202028
+      "price_low": 2022.486,
+      "price_high": 2026.644,
+      "long_intensity": 0.2991424467525148,
+      "short_intensity": 0.1763678808601951
     },
     {
-      "price_low": 2034.4492500000001,
-      "price_high": 2038.7095,
-      "long_intensity": 0.2904976530909689,
-      "short_intensity": 0.1339848302955383
+      "price_low": 2026.644,
+      "price_high": 2030.8020000000001,
+      "long_intensity": 0.27155171297415703,
+      "short_intensity": 0.1616208462624293
     },
     {
-      "price_low": 2038.7095,
-      "price_high": 2042.96975,
-      "long_intensity": 0.28961995365480486,
-      "short_intensity": 0.17389018396692127
+      "price_low": 2030.8020000000001,
+      "price_high": 2034.96,
+      "long_intensity": 0.2577488783835084,
+      "short_intensity": 0.15245097949700184
     },
     {
-      "price_low": 2042.96975,
-      "price_high": 2047.23,
-      "long_intensity": 0.27044977579135204,
-      "short_intensity": 0.1624020503505556
+      "price_low": 2034.96,
+      "price_high": 2039.118,
+      "long_intensity": 0.24854777591400723,
+      "short_intensity": 0.11745472563571886
     },
     {
-      "price_low": 2047.23,
-      "price_high": 2051.49025,
-      "long_intensity": 0.32550879687523804,
-      "short_intensity": 0.12557028573672513
+      "price_low": 2039.118,
+      "price_high": 2043.276,
+      "long_intensity": 0.3579548997323957,
+      "short_intensity": 0.1354829407831064
     },
     {
-      "price_low": 2051.49025,
-      "price_high": 2055.7505,
-      "long_intensity": 0.20737256522552636,
-      "short_intensity": 0.13848093304692516
+      "price_low": 2043.276,
+      "price_high": 2047.434,
+      "long_intensity": 0.294258259082955,
+      "short_intensity": 0.12521231741874236
     },
     {
-      "price_low": 2055.7505,
-      "price_high": 2060.01075,
-      "long_intensity": 0.204234519685837,
-      "short_intensity": 0.1499817868200603
+      "price_low": 2047.434,
+      "price_high": 2051.592,
+      "long_intensity": 0.2076801644565055,
+      "short_intensity": 0.12228408068559854
     },
     {
-      "price_low": 2060.01075,
-      "price_high": 2064.2709999999997,
-      "long_intensity": 0.22642099554463074,
-      "short_intensity": 0.11520247851926602
+      "price_low": 2051.592,
+      "price_high": 2055.75,
+      "long_intensity": 0.18424899043037216,
+      "short_intensity": 0.11665137443950914
     },
     {
-      "price_low": 2064.2709999999997,
-      "price_high": 2068.53125,
-      "long_intensity": 0.2169137995338898,
-      "short_intensity": 0.17991298717291174
+      "price_low": 2055.75,
+      "price_high": 2059.908,
+      "long_intensity": 0.1702440550209399,
+      "short_intensity": 0.1331919482331361
     },
     {
-      "price_low": 2068.53125,
-      "price_high": 2072.7915000000003,
-      "long_intensity": 0.2334255700975228,
-      "short_intensity": 0.15489397489337942
+      "price_low": 2059.908,
+      "price_high": 2064.066,
+      "long_intensity": 0.185166359311556,
+      "short_intensity": 0.15510756864037706
     },
     {
-      "price_low": 2072.7915000000003,
-      "price_high": 2077.05175,
-      "long_intensity": 0.24149216706070933,
-      "short_intensity": 0.14538269838326964
+      "price_low": 2064.066,
+      "price_high": 2068.224,
+      "long_intensity": 0.17729309518081973,
+      "short_intensity": 0.16010748152528717
     },
     {
-      "price_low": 2077.05175,
-      "price_high": 2081.312,
-      "long_intensity": 0.25442066494882465,
-      "short_intensity": 0.18452166651441665
+      "price_low": 2068.224,
+      "price_high": 2072.382,
+      "long_intensity": 0.19611692039981332,
+      "short_intensity": 0.13928789653767412
     },
     {
-      "price_low": 2081.312,
-      "price_high": 2085.57225,
-      "long_intensity": 0.27383182232616554,
-      "short_intensity": 0.16362778761465138
+      "price_low": 2072.382,
+      "price_high": 2076.54,
+      "long_intensity": 0.19567305615071492,
+      "short_intensity": 0.1401989975520925
     },
     {
-      "price_low": 2085.57225,
-      "price_high": 2089.8325,
-      "long_intensity": 0.4425478854669654,
-      "short_intensity": 0.22577092215375086
-    },
-    {
-      "price_low": 2089.8325,
-      "price_high": 2094.09275,
-      "long_intensity": 0.2933247467727865,
-      "short_intensity": 0.221243664900407
-    },
-    {
-      "price_low": 2094.09275,
-      "price_high": 2098.353,
-      "long_intensity": 0.31642828275979823,
-      "short_intensity": 0.21159958940384688
-    },
-    {
-      "price_low": 2098.353,
-      "price_high": 2102.61325,
-      "long_intensity": 0.296161721200626,
-      "short_intensity": 0.21748953802967103
-    },
-    {
-      "price_low": 2102.61325,
-      "price_high": 2106.8735,
-      "long_intensity": 0.28296548165362273,
-      "short_intensity": 0.19890865462079516
-    },
-    {
-      "price_low": 2106.8735,
-      "price_high": 2111.13375,
-      "long_intensity": 0.24732558850716338,
-      "short_intensity": 0.1942722690759665
-    },
-    {
-      "price_low": 2111.13375,
-      "price_high": 2115.3940000000002,
-      "long_intensity": 0.2748082229371309,
-      "short_intensity": 0.18244831437991121
-    },
-    {
-      "price_low": 2115.3940000000002,
-      "price_high": 2119.65425,
-      "long_intensity": 0.24325889045221286,
-      "short_intensity": 0.20309809620155025
-    },
-    {
-      "price_low": 2119.65425,
-      "price_high": 2123.9145,
-      "long_intensity": 0.2826566911579034,
-      "short_intensity": 0.22708199789842715
-    },
-    {
-      "price_low": 2123.9145,
-      "price_high": 2128.17475,
-      "long_intensity": 0.432385817432821,
-      "short_intensity": 0.241127366029023
-    },
-    {
-      "price_low": 2128.17475,
-      "price_high": 2132.435,
-      "long_intensity": 0.030468687737939773,
-      "short_intensity": 0.10250125584212812
+      "price_low": 2076.54,
+      "price_high": 2080.6980000000003,
+      "long_intensity": 0.21061119803929407,
+      "short_intensity": 0.09652564615372873
     }
   ],
   "exhaustion_pattern": null,
   "futures_context": {
     "symbol": "PF_ETHUSD",
-    "mark_price": 1694.59488026046,
-    "open_interest": 29652.748,
-    "volume_24h": 107354.841,
-    "funding_rate_hourly_pct": 0.00056968375,
-    "funding_rate_prediction_hourly_pct": 0.0005377633333333
+    "mark_price": 1665.6334278118,
+    "open_interest": 30204.215,
+    "volume_24h": 134434.778,
+    "funding_rate_hourly_pct": 0.0003973591666667,
+    "funding_rate_prediction_hourly_pct": -0.0004554475
   },
   "diff": [
     {
       "kind": "Current month open",
-      "status": "removed",
-      "old_price": 2252.37,
-      "new_price": null,
+      "status": "new",
+      "old_price": null,
+      "new_price": 1665.2285000000002,
       "change_pct": null
     },
     {
       "kind": "Current week open",
-      "status": "new",
-      "old_price": null,
+      "status": "unchanged",
+      "old_price": 1649.1577499999999,
       "new_price": 1649.1577499999999,
-      "change_pct": null
+      "change_pct": 0.0
     },
     {
       "kind": "Flip resistance",
@@ -995,30 +941,30 @@
     {
       "kind": "Golden pocket",
       "status": "unchanged",
-      "old_price": 1648.70238,
+      "old_price": 1649.1577499999999,
       "new_price": 1649.1577499999999,
-      "change_pct": 0.027619903114345153
+      "change_pct": 0.0
     },
     {
       "kind": "POC (60d)",
-      "status": "moved",
-      "old_price": 2236.328125,
-      "new_price": 1665.937625,
-      "change_pct": -25.505671266375547
+      "status": "unchanged",
+      "old_price": 1665.937625,
+      "new_price": 1665.2285000000002,
+      "change_pct": -0.04256611948480713
     },
     {
       "kind": "Prior month high",
-      "status": "moved",
-      "old_price": 2777.589375,
+      "status": "unchanged",
+      "old_price": 2447.27,
       "new_price": 2447.27,
-      "change_pct": -11.89230409552528
+      "change_pct": 0.0
     },
     {
       "kind": "Prior month low",
-      "status": "moved",
-      "old_price": 2170.0,
+      "status": "unchanged",
+      "old_price": 1536.0,
       "new_price": 1536.0,
-      "change_pct": -29.216589861751153
+      "change_pct": 0.0
     },
     {
       "kind": "Prior week high",
@@ -1036,10 +982,10 @@
     },
     {
       "kind": "Range high (60d)",
-      "status": "unchanged",
-      "old_price": 2777.589375,
-      "new_price": 2776.46,
-      "change_pct": -0.04066025778198341
+      "status": "moved",
+      "old_price": 2776.46,
+      "new_price": 2738.82,
+      "change_pct": -1.3556831360797517
     },
     {
       "kind": "Range low (60d)",
@@ -1051,16 +997,16 @@
     {
       "kind": "VAH (60d)",
       "status": "moved",
-      "old_price": 2777.589375,
-      "new_price": 2396.5705,
-      "change_pct": -13.717609896891265
+      "old_price": 2396.5705,
+      "new_price": 2375.916,
+      "change_pct": -0.8618356939635051
     },
     {
       "kind": "VAL (60d)",
-      "status": "moved",
-      "old_price": 1814.46875,
+      "status": "unchanged",
+      "old_price": 1536.0,
       "new_price": 1536.0,
-      "change_pct": -15.347122952654873
+      "change_pct": 0.0
     }
   ]
 }
