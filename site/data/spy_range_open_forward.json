@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study_version": "range-open-forward-v1",
   "asset": "spy",
-  "generated_at_utc": "2026-12-10T15:03:47.940173+00:00",
+  "generated_at_utc": "2026-12-10T19:02:30.768420+00:00",
   "forward_start_utc": "2026-11-08T00:00:00+00:00",
   "source": {
     "name": "Alpaca historical SPY bars (IEX feed)",
@@ -30,10 +30,10 @@
   "summary": {
     "total_events": 23,
     "wait_events": 14,
-    "pending_events": 1,
-    "resolved_edge_session_rows": 8,
-    "resolved_edge_events": 8,
-    "resolved_lower_edge_events": 8,
+    "pending_events": 0,
+    "resolved_edge_session_rows": 9,
+    "resolved_edge_events": 9,
+    "resolved_lower_edge_events": 9,
     "resolved_upper_edge_events": 0,
     "evidence_gate_passed": false,
     "positive_directional_60m_rate_pct": null
@@ -820,7 +820,7 @@
       "opening_price": 718.06,
       "range_position_pct": 33.45,
       "location": "lower-edge",
-      "status": "pending",
+      "status": "resolved",
       "horizons": {
         "15": {
           "raw_return_pct": 0.7625,
@@ -830,13 +830,19 @@
           "raw_return_pct": 0.5334,
           "direction_aligned_return_pct": 0.5334
         },
-        "60": null,
-        "120": null
+        "60": {
+          "raw_return_pct": -0.4846,
+          "direction_aligned_return_pct": -0.4846
+        },
+        "120": {
+          "raw_return_pct": -0.8565,
+          "direction_aligned_return_pct": -0.8565
+        }
       },
-      "max_favorable_excursion_pct": null,
-      "max_adverse_excursion_pct": null,
-      "sweep_reclaim": null,
-      "resolved_at_utc": null
+      "max_favorable_excursion_pct": 1.0473,
+      "max_adverse_excursion_pct": 0.9498,
+      "sweep_reclaim": false,
+      "resolved_at_utc": "2026-12-10T16:30:00+00:00"
     }
   ]
 }
