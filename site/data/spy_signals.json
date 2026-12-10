@@ -1,6 +1,23 @@
 {
-  "generated_at_utc": "2026-12-10T10:17:10.293828+00:00",
+  "generated_at_utc": "2026-12-10T15:03:20.735903+00:00",
   "trades": [
+    {
+      "signal_time": 1733846100,
+      "direction": "put",
+      "n_confirmed": 1,
+      "confirmed_timeframes": [
+        10
+      ],
+      "entry_underlying": 605.0,
+      "strike": 605.0,
+      "expiry_date": "2024-12-12",
+      "entry_premium": 2.596428383352304,
+      "exit_time": 1733857500,
+      "exit_underlying": 603.855,
+      "exit_premium": 3.1211462385039113,
+      "exit_reason": "target",
+      "pct_return": 0.20209217343177122
+    },
     {
       "signal_time": 1734017400,
       "direction": "call",
@@ -2689,13 +2706,13 @@
       ],
       "entry_underlying": 722.705,
       "strike": 723.0,
-      "expiry_date": null,
-      "entry_premium": null,
-      "exit_time": 1796742000,
-      "exit_underlying": 722.705,
-      "exit_premium": null,
-      "exit_reason": "incomplete",
-      "pct_return": null
+      "expiry_date": "2026-12-10",
+      "entry_premium": 5.0069372517773445,
+      "exit_time": 1796744400,
+      "exit_underlying": 720.1,
+      "exit_premium": 6.391736161646918,
+      "exit_reason": "target",
+      "pct_return": 0.27657604643996736
     }
   ]
 }
