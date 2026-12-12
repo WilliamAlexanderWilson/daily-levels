@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study_version": "range-open-forward-v1",
   "asset": "eth",
-  "generated_at_utc": "2026-12-11T11:29:02.776663+00:00",
+  "generated_at_utc": "2026-12-12T08:07:41.655791+00:00",
   "forward_start_utc": "2026-11-08T00:00:00+00:00",
   "source": {
     "name": "Coinbase Exchange BTC-USD/ETH-USD candles",
@@ -28,12 +28,12 @@
     ]
   },
   "summary": {
-    "total_events": 174,
+    "total_events": 175,
     "wait_events": 0,
     "pending_events": 0,
-    "resolved_edge_session_rows": 174,
-    "resolved_edge_events": 124,
-    "resolved_lower_edge_events": 124,
+    "resolved_edge_session_rows": 175,
+    "resolved_edge_events": 125,
+    "resolved_lower_edge_events": 125,
     "resolved_upper_edge_events": 0,
     "evidence_gate_passed": false,
     "positive_directional_60m_rate_pct": null
@@ -6128,6 +6128,41 @@
       "max_adverse_excursion_pct": 0.1731,
       "sweep_reclaim": false,
       "resolved_at_utc": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "id": "eth|new-york|2026-12-11T14:30:00+00:00",
+      "session_key": "new-york",
+      "session_name": "New York",
+      "opened_at_utc": "2026-12-11T14:30:00+00:00",
+      "range_start_utc": "2026-10-12T14:30:00+00:00",
+      "range_low": 1240.75,
+      "range_high": 2535.25,
+      "opening_price": 1440.85,
+      "range_position_pct": 15.46,
+      "location": "lower-edge",
+      "status": "resolved",
+      "horizons": {
+        "15": {
+          "raw_return_pct": -1.4755,
+          "direction_aligned_return_pct": -1.4755
+        },
+        "30": {
+          "raw_return_pct": -1.8788,
+          "direction_aligned_return_pct": -1.8788
+        },
+        "60": {
+          "raw_return_pct": -0.9016,
+          "direction_aligned_return_pct": -0.9016
+        },
+        "120": {
+          "raw_return_pct": 0.0562,
+          "direction_aligned_return_pct": 0.0562
+        }
+      },
+      "max_favorable_excursion_pct": 0.5434,
+      "max_adverse_excursion_pct": 2.1175,
+      "sweep_reclaim": false,
+      "resolved_at_utc": "2026-12-11T16:30:00+00:00"
     }
   ]
 }
