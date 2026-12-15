@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study_version": "range-open-forward-v1",
   "asset": "spy",
-  "generated_at_utc": "2026-12-15T14:38:51.307393+00:00",
+  "generated_at_utc": "2026-12-15T15:58:51.591387+00:00",
   "forward_start_utc": "2026-11-08T00:00:00+00:00",
   "source": {
     "name": "Alpaca historical SPY bars (IEX feed)",
@@ -927,9 +927,18 @@
       "location": "lower-edge",
       "status": "pending",
       "horizons": {
-        "15": null,
-        "30": null,
-        "60": null,
+        "15": {
+          "raw_return_pct": -0.0955,
+          "direction_aligned_return_pct": -0.0955
+        },
+        "30": {
+          "raw_return_pct": -0.5105,
+          "direction_aligned_return_pct": -0.5105
+        },
+        "60": {
+          "raw_return_pct": -0.8299,
+          "direction_aligned_return_pct": -0.8299
+        },
         "120": null
       },
       "max_favorable_excursion_pct": null,

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "asset": "spy",
-  "generated_at_utc": "2026-12-15T14:38:51.182730+00:00",
+  "generated_at_utc": "2026-12-15T15:58:51.514611+00:00",
   "coverage_start_utc": "2024-12-16T14:30:00+00:00",
-  "coverage_end_utc": "2026-12-15T14:35:00+00:00",
+  "coverage_end_utc": "2026-12-15T15:55:00+00:00",
   "candle_interval_minutes": 5,
   "source": {
     "name": "Alpaca historical SPY bars (IEX feed)",
@@ -33,22 +33,22 @@
       "evidence_status": "measured",
       "horizons": {
         "15": {
-          "n": 499,
-          "median_return_pct": 0.002,
+          "n": 500,
+          "median_return_pct": 0.0013,
           "median_abs_move_pct": 0.119,
-          "up_rate_pct": 50.3
+          "up_rate_pct": 50.2
         },
         "30": {
-          "n": 499,
-          "median_return_pct": 0.0256,
-          "median_abs_move_pct": 0.1688,
-          "up_rate_pct": 54.5
+          "n": 500,
+          "median_return_pct": 0.0251,
+          "median_abs_move_pct": 0.1695,
+          "up_rate_pct": 54.4
         },
         "60": {
-          "n": 498,
-          "median_return_pct": 0.0239,
-          "median_abs_move_pct": 0.2308,
-          "up_rate_pct": 51.8
+          "n": 499,
+          "median_return_pct": 0.0233,
+          "median_abs_move_pct": 0.231,
+          "up_rate_pct": 51.7
         },
         "120": {
           "n": 498,
