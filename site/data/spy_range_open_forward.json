@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study_version": "range-open-forward-v1",
   "asset": "spy",
-  "generated_at_utc": "2026-12-17T13:52:46.257306+00:00",
+  "generated_at_utc": "2026-12-17T16:19:49.708536+00:00",
   "forward_start_utc": "2026-11-08T00:00:00+00:00",
   "source": {
     "name": "Alpaca historical SPY bars (IEX feed)",
@@ -28,9 +28,9 @@
     ]
   },
   "summary": {
-    "total_events": 27,
+    "total_events": 28,
     "wait_events": 14,
-    "pending_events": 0,
+    "pending_events": 1,
     "resolved_edge_session_rows": 13,
     "resolved_edge_events": 13,
     "resolved_lower_edge_events": 13,
@@ -983,6 +983,38 @@
       "max_adverse_excursion_pct": 0.6055,
       "sweep_reclaim": false,
       "resolved_at_utc": "2026-12-16T16:30:00+00:00"
+    },
+    {
+      "id": "spy|new-york|2026-12-17T14:30:00+00:00",
+      "session_key": "new-york",
+      "session_name": "New York",
+      "opened_at_utc": "2026-12-17T14:30:00+00:00",
+      "range_start_utc": "2026-10-18T14:30:00+00:00",
+      "range_low": 686.75,
+      "range_high": 774.405,
+      "opening_price": 704.89,
+      "range_position_pct": 20.69,
+      "location": "lower-edge",
+      "status": "pending",
+      "horizons": {
+        "15": {
+          "raw_return_pct": 0.4795,
+          "direction_aligned_return_pct": 0.4795
+        },
+        "30": {
+          "raw_return_pct": 0.8526,
+          "direction_aligned_return_pct": 0.8526
+        },
+        "60": {
+          "raw_return_pct": 0.998,
+          "direction_aligned_return_pct": 0.998
+        },
+        "120": null
+      },
+      "max_favorable_excursion_pct": null,
+      "max_adverse_excursion_pct": null,
+      "sweep_reclaim": null,
+      "resolved_at_utc": null
     }
   ]
 }
