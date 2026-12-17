@@ -1,7 +1,7 @@
 {
   "symbol": "QQQ",
-  "generated_at_utc": "2026-12-17T20:26:52.772023+00:00",
-  "price": 666.15,
+  "generated_at_utc": "2026-12-17T22:44:25.511213+00:00",
+  "price": 663.52,
   "source": "Alpaca historical bars (free IEX feed)",
   "is_live": false,
   "range_context": {
@@ -9,8 +9,8 @@
     "method": "Prior 20 completed regular sessions",
     "lookback_sessions": 20,
     "edge_fraction": 0.15,
-    "window_start": "2026-11-17",
-    "window_end": "2026-12-16",
+    "window_start": "2026-11-18",
+    "window_end": "2026-12-17",
     "high": 675.45,
     "upper_edge_min": 665.0745000000001,
     "midpoint": 640.865,
@@ -18,8 +18,8 @@
     "low": 606.28,
     "width": 69.17000000000007,
     "width_pct": 10.793224782130412,
-    "position_pct": 86.55486482579144,
-    "state": "upper_edge",
+    "position_pct": 82.75263842706369,
+    "state": "middle",
     "is_signal": false,
     "session_scope": "U.S. regular session, 9:30 AM\u20134:00 PM New York time",
     "source_limit": "Alpaca free IEX feed; one exchange, not consolidated SIP"
@@ -13647,6 +13647,41 @@
         "high": 666.54,
         "low": 665.895,
         "close": 666.33
+      },
+      {
+        "time": 1797539700,
+        "open": 666.28,
+        "high": 666.48,
+        "low": 665.48,
+        "close": 665.48
+      },
+      {
+        "time": 1797540300,
+        "open": 665.475,
+        "high": 665.63,
+        "low": 665.12,
+        "close": 665.25
+      },
+      {
+        "time": 1797540900,
+        "open": 665.25,
+        "high": 665.605,
+        "low": 664.01,
+        "close": 665.31
+      },
+      {
+        "time": 1797541500,
+        "open": 664.72,
+        "high": 667.68,
+        "low": 664.72,
+        "close": 667.55
+      },
+      {
+        "time": 1797543900,
+        "open": 663.14,
+        "high": 663.19,
+        "low": 663.13,
+        "close": 663.13
       }
     ],
     "15": [
@@ -22987,6 +23022,27 @@
         "high": 666.54,
         "low": 665.32,
         "close": 666.26
+      },
+      {
+        "time": 1797539700,
+        "open": 666.165,
+        "high": 666.48,
+        "low": 665.48,
+        "close": 665.48
+      },
+      {
+        "time": 1797540600,
+        "open": 665.475,
+        "high": 665.63,
+        "low": 664.82,
+        "close": 665.08
+      },
+      {
+        "time": 1797541500,
+        "open": 665.05,
+        "high": 667.68,
+        "low": 664.01,
+        "close": 667.55
       }
     ],
     "20": [
@@ -30108,6 +30164,27 @@
         "high": 666.54,
         "low": 665.32,
         "close": 666.33
+      },
+      {
+        "time": 1797540300,
+        "open": 666.28,
+        "high": 666.48,
+        "low": 665.12,
+        "close": 665.25
+      },
+      {
+        "time": 1797541500,
+        "open": 665.25,
+        "high": 667.68,
+        "low": 664.01,
+        "close": 667.55
+      },
+      {
+        "time": 1797543900,
+        "open": 663.14,
+        "high": 663.19,
+        "low": 663.13,
+        "close": 663.13
       }
     ],
     "30": [
@@ -34982,6 +35059,20 @@
         "high": 666.27,
         "low": 663.62,
         "close": 665.97
+      },
+      {
+        "time": 1797539700,
+        "open": 666.07,
+        "high": 666.54,
+        "low": 665.32,
+        "close": 665.48
+      },
+      {
+        "time": 1797541500,
+        "open": 665.475,
+        "high": 667.68,
+        "low": 664.01,
+        "close": 667.55
       }
     ]
   }
