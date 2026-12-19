@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T00:00:00+00:00",
-  "current_range_data_through": "2026-12-19T00:00:00+00:00",
+  "generated_at": "2026-12-19T04:00:00+00:00",
+  "current_range_data_through": "2026-12-19T04:00:00+00:00",
   "research_metrics_through": "2026-11-06T04:00:00+00:00",
   "instrument": "Kraken PF_XBTUSD perpetual futures",
   "timeframe": "4h",
   "history": {
     "start": "2022-03-23T08:00:00+00:00",
-    "end": "2026-12-18T20:00:00+00:00",
-    "candles": 10390
+    "end": "2026-12-19T00:00:00+00:00",
+    "candles": 10391
   },
   "split": {
     "train_end": "2024-01-01T00:00:00+00:00",
@@ -88,7 +88,7 @@
   "forward_tracking": {
     "version": "range-rejection-v1",
     "frozen_at": "2026-11-06T04:00:00+00:00",
-    "data_through": "2026-12-19T00:00:00+00:00",
+    "data_through": "2026-12-19T04:00:00+00:00",
     "mode": "candidate-level observation only; no real orders and no combined portfolio",
     "candidate_count": 6,
     "validated_candidate_key": null
@@ -123,16 +123,16 @@
         "maximum": 4000
       },
       "latest_range": {
-        "low": 41949.0,
-        "high": 51098.0,
-        "midpoint": 46523.5,
-        "width": 9149.0,
-        "width_pct": 19.67,
-        "width_atr": 8.53,
-        "low_touches": 4,
-        "high_touches": 4,
+        "low": 42459.0,
+        "high": 54800.0,
+        "midpoint": 48629.5,
+        "width": 12341.0,
+        "width_pct": 25.38,
+        "width_atr": 7.59,
+        "low_touches": 9,
+        "high_touches": 1,
         "active_now": false,
-        "status": "current width is outside this definition"
+        "status": "current width is outside this definition; both edges do not have enough tests"
       },
       "metrics": {
         "train": {
@@ -787,7 +787,7 @@
         "midpoint": 51119.5,
         "width": 20685.0,
         "width_pct": 40.46,
-        "width_atr": 19.29,
+        "width_atr": 12.73,
         "low_touches": 7,
         "high_touches": 23,
         "active_now": false,
@@ -1458,16 +1458,16 @@
         "maximum": 0.1
       },
       "latest_range": {
-        "low": 41949.0,
-        "high": 51098.0,
-        "midpoint": 46523.5,
-        "width": 9149.0,
-        "width_pct": 19.67,
-        "width_atr": 8.53,
-        "low_touches": 4,
-        "high_touches": 4,
+        "low": 42459.0,
+        "high": 54800.0,
+        "midpoint": 48629.5,
+        "width": 12341.0,
+        "width_pct": 25.38,
+        "width_atr": 7.59,
+        "low_touches": 9,
+        "high_touches": 1,
         "active_now": false,
-        "status": "current width is outside this definition"
+        "status": "current width is outside this definition; both edges do not have enough tests"
       },
       "metrics": {
         "train": {
@@ -2122,7 +2122,7 @@
         "midpoint": 51119.5,
         "width": 20685.0,
         "width_pct": 40.46,
-        "width_atr": 19.29,
+        "width_atr": 12.73,
         "low_touches": 7,
         "high_touches": 23,
         "active_now": false,
@@ -2793,16 +2793,16 @@
         "maximum": 8.0
       },
       "latest_range": {
-        "low": 41949.0,
-        "high": 51098.0,
-        "midpoint": 46523.5,
-        "width": 9149.0,
-        "width_pct": 19.67,
-        "width_atr": 8.53,
-        "low_touches": 4,
-        "high_touches": 4,
+        "low": 42459.0,
+        "high": 54800.0,
+        "midpoint": 48629.5,
+        "width": 12341.0,
+        "width_pct": 25.38,
+        "width_atr": 7.59,
+        "low_touches": 9,
+        "high_touches": 1,
         "active_now": false,
-        "status": "current width is outside this definition"
+        "status": "both edges do not have enough tests"
       },
       "metrics": {
         "train": {
@@ -3457,7 +3457,7 @@
         "midpoint": 51119.5,
         "width": 20685.0,
         "width_pct": 40.46,
-        "width_atr": 19.29,
+        "width_atr": 12.73,
         "low_touches": 7,
         "high_touches": 23,
         "active_now": false,
@@ -4123,10 +4123,10 @@
     "scope": "latest completed Kraken 4h BTC/USD spot bars available from the bounded recent-only endpoint",
     "futures_market": "PF_XBTUSD perpetual futures trade candles",
     "spot_market": "BTC/USD spot candles",
-    "comparison_start": "2026-08-21T00:00:00+00:00",
-    "comparison_end": "2026-12-18T20:00:00+00:00",
-    "aligned_start": "2026-08-21T00:00:00+00:00",
-    "aligned_end": "2026-12-18T20:00:00+00:00",
+    "comparison_start": "2026-08-21T04:00:00+00:00",
+    "comparison_end": "2026-12-19T00:00:00+00:00",
+    "aligned_start": "2026-08-21T04:00:00+00:00",
+    "aligned_end": "2026-12-19T00:00:00+00:00",
     "overlap_candles": 720,
     "futures_candles_in_window": 720,
     "spot_candles_in_window": 720,
@@ -4143,11 +4143,11 @@
         "max_abs_pct": 0.0641
       },
       "high": {
-        "mean_signed_pct": 0.027,
+        "mean_signed_pct": 0.0483,
         "median_signed_pct": 0.019,
         "median_abs_pct": 0.0206,
         "p95_abs_pct": 0.0999,
-        "max_abs_pct": 0.9356
+        "max_abs_pct": 16.0279
       },
       "low": {
         "mean_signed_pct": -0.0166,
@@ -4157,8 +4157,8 @@
         "max_abs_pct": 2.1176
       },
       "close": {
-        "mean_signed_pct": 0.0065,
-        "median_signed_pct": 0.0068,
+        "mean_signed_pct": 0.0066,
+        "median_signed_pct": 0.0069,
         "median_abs_pct": 0.0105,
         "p95_abs_pct": 0.0334,
         "max_abs_pct": 0.0841
