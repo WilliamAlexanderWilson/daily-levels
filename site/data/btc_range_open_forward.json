@@ -2,7 +2,7 @@
   "schema_version": 1,
   "study_version": "range-open-forward-v1",
   "asset": "btc",
-  "generated_at_utc": "2026-12-22T03:10:45.321416+00:00",
+  "generated_at_utc": "2026-12-22T23:46:04.614635+00:00",
   "forward_start_utc": "2026-11-08T00:00:00+00:00",
   "source": {
     "name": "Coinbase Exchange BTC-USD/ETH-USD candles",
@@ -28,12 +28,12 @@
     ]
   },
   "summary": {
-    "total_events": 221,
+    "total_events": 226,
     "wait_events": 0,
-    "pending_events": 1,
-    "resolved_edge_session_rows": 220,
-    "resolved_edge_events": 157,
-    "resolved_lower_edge_events": 157,
+    "pending_events": 2,
+    "resolved_edge_session_rows": 224,
+    "resolved_edge_events": 160,
+    "resolved_lower_edge_events": 160,
     "resolved_upper_edge_events": 0,
     "evidence_gate_passed": false,
     "positive_directional_60m_rate_pct": null
@@ -7750,7 +7750,7 @@
       "opening_price": 44844.74,
       "range_position_pct": 9.85,
       "location": "lower-edge",
-      "status": "pending",
+      "status": "resolved",
       "horizons": {
         "15": {
           "raw_return_pct": -0.1042,
@@ -7764,6 +7764,172 @@
           "raw_return_pct": 1.0003,
           "direction_aligned_return_pct": 1.0003
         },
+        "120": {
+          "raw_return_pct": 1.7258,
+          "direction_aligned_return_pct": 1.7258
+        }
+      },
+      "max_favorable_excursion_pct": 1.9794,
+      "max_adverse_excursion_pct": 0.2042,
+      "sweep_reclaim": false,
+      "resolved_at_utc": "2026-12-22T03:30:00+00:00"
+    },
+    {
+      "id": "btc|london|2026-12-22T08:00:00+00:00",
+      "session_key": "london",
+      "session_name": "London",
+      "opened_at_utc": "2026-12-22T08:00:00+00:00",
+      "range_start_utc": "2026-10-23T08:00:00+00:00",
+      "range_low": 40787.96,
+      "range_high": 81962.0,
+      "opening_price": 44906.05,
+      "range_position_pct": 10.0,
+      "location": "lower-edge",
+      "status": "resolved",
+      "horizons": {
+        "15": {
+          "raw_return_pct": -0.0998,
+          "direction_aligned_return_pct": -0.0998
+        },
+        "30": {
+          "raw_return_pct": 0.7292,
+          "direction_aligned_return_pct": 0.7292
+        },
+        "60": {
+          "raw_return_pct": 1.2954,
+          "direction_aligned_return_pct": 1.2954
+        },
+        "120": {
+          "raw_return_pct": 0.9284,
+          "direction_aligned_return_pct": 0.9284
+        }
+      },
+      "max_favorable_excursion_pct": 1.6119,
+      "max_adverse_excursion_pct": 0.2683,
+      "sweep_reclaim": false,
+      "resolved_at_utc": "2026-12-22T10:00:00+00:00"
+    },
+    {
+      "id": "btc|xetra|2026-12-22T08:00:00+00:00",
+      "session_key": "xetra",
+      "session_name": "Frankfurt",
+      "opened_at_utc": "2026-12-22T08:00:00+00:00",
+      "range_start_utc": "2026-10-23T08:00:00+00:00",
+      "range_low": 40787.96,
+      "range_high": 81962.0,
+      "opening_price": 44906.05,
+      "range_position_pct": 10.0,
+      "location": "lower-edge",
+      "status": "resolved",
+      "horizons": {
+        "15": {
+          "raw_return_pct": -0.0998,
+          "direction_aligned_return_pct": -0.0998
+        },
+        "30": {
+          "raw_return_pct": 0.7292,
+          "direction_aligned_return_pct": 0.7292
+        },
+        "60": {
+          "raw_return_pct": 1.2954,
+          "direction_aligned_return_pct": 1.2954
+        },
+        "120": {
+          "raw_return_pct": 0.9284,
+          "direction_aligned_return_pct": 0.9284
+        }
+      },
+      "max_favorable_excursion_pct": 1.6119,
+      "max_adverse_excursion_pct": 0.2683,
+      "sweep_reclaim": false,
+      "resolved_at_utc": "2026-12-22T10:00:00+00:00"
+    },
+    {
+      "id": "btc|new-york|2026-12-22T14:30:00+00:00",
+      "session_key": "new-york",
+      "session_name": "New York",
+      "opened_at_utc": "2026-12-22T14:30:00+00:00",
+      "range_start_utc": "2026-10-23T14:30:00+00:00",
+      "range_low": 40787.96,
+      "range_high": 81890.0,
+      "opening_price": 45222.36,
+      "range_position_pct": 10.79,
+      "location": "lower-edge",
+      "status": "resolved",
+      "horizons": {
+        "15": {
+          "raw_return_pct": 0.2255,
+          "direction_aligned_return_pct": 0.2255
+        },
+        "30": {
+          "raw_return_pct": 0.4774,
+          "direction_aligned_return_pct": 0.4774
+        },
+        "60": {
+          "raw_return_pct": 0.3677,
+          "direction_aligned_return_pct": 0.3677
+        },
+        "120": {
+          "raw_return_pct": 0.1092,
+          "direction_aligned_return_pct": 0.1092
+        }
+      },
+      "max_favorable_excursion_pct": 0.869,
+      "max_adverse_excursion_pct": 0.0463,
+      "sweep_reclaim": false,
+      "resolved_at_utc": "2026-12-22T16:30:00+00:00"
+    },
+    {
+      "id": "btc|cme-equity|2026-12-22T23:00:00+00:00",
+      "session_key": "cme-equity",
+      "session_name": "Chicago",
+      "opened_at_utc": "2026-12-22T23:00:00+00:00",
+      "range_start_utc": "2026-10-23T23:00:00+00:00",
+      "range_low": 40787.96,
+      "range_high": 81890.0,
+      "opening_price": 48701.78,
+      "range_position_pct": 19.25,
+      "location": "lower-edge",
+      "status": "pending",
+      "horizons": {
+        "15": {
+          "raw_return_pct": -0.5318,
+          "direction_aligned_return_pct": -0.5318
+        },
+        "30": {
+          "raw_return_pct": -1.1094,
+          "direction_aligned_return_pct": -1.1094
+        },
+        "60": null,
+        "120": null
+      },
+      "max_favorable_excursion_pct": null,
+      "max_adverse_excursion_pct": null,
+      "sweep_reclaim": null,
+      "resolved_at_utc": null
+    },
+    {
+      "id": "btc|sydney|2026-12-22T23:00:00+00:00",
+      "session_key": "sydney",
+      "session_name": "Sydney",
+      "opened_at_utc": "2026-12-22T23:00:00+00:00",
+      "range_start_utc": "2026-10-23T23:00:00+00:00",
+      "range_low": 40787.96,
+      "range_high": 81890.0,
+      "opening_price": 48701.78,
+      "range_position_pct": 19.25,
+      "location": "lower-edge",
+      "status": "pending",
+      "horizons": {
+        "15": {
+          "raw_return_pct": -0.5318,
+          "direction_aligned_return_pct": -0.5318
+        },
+        "30": {
+          "raw_return_pct": -1.1094,
+          "direction_aligned_return_pct": -1.1094
+        },
+        "60": null,
         "120": null
       },
       "max_favorable_excursion_pct": null,
