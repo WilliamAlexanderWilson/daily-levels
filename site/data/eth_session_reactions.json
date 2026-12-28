@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "asset": "eth",
-  "generated_at_utc": "2026-12-27T10:48:05.550234+00:00",
-  "coverage_start_utc": "2026-10-28T10:30:00+00:00",
-  "coverage_end_utc": "2026-12-27T10:30:00+00:00",
+  "generated_at_utc": "2026-12-28T07:43:57.657922+00:00",
+  "coverage_start_utc": "2026-10-29T07:15:00+00:00",
+  "coverage_end_utc": "2026-12-28T07:15:00+00:00",
   "candle_interval_minutes": 15,
   "source": {
     "name": "Coinbase Exchange BTC-USD/ETH-USD candles",
@@ -33,34 +33,34 @@
       "evidence_status": "measured",
       "horizons": {
         "15": {
-          "n": 43,
-          "median_return_pct": -0.05,
-          "median_abs_move_pct": 0.2887,
-          "up_rate_pct": 44.2
+          "n": 42,
+          "median_return_pct": -0.0538,
+          "median_abs_move_pct": 0.3113,
+          "up_rate_pct": 42.9
         },
         "30": {
-          "n": 43,
-          "median_return_pct": -0.0731,
-          "median_abs_move_pct": 0.5535,
-          "up_rate_pct": 41.9
+          "n": 42,
+          "median_return_pct": -0.1063,
+          "median_abs_move_pct": 0.554,
+          "up_rate_pct": 42.9
         },
         "60": {
-          "n": 43,
-          "median_return_pct": -0.44,
-          "median_abs_move_pct": 0.8524,
-          "up_rate_pct": 39.5
+          "n": 42,
+          "median_return_pct": -0.4852,
+          "median_abs_move_pct": 0.877,
+          "up_rate_pct": 40.5
         },
         "120": {
-          "n": 43,
-          "median_return_pct": -0.135,
-          "median_abs_move_pct": 0.9254,
-          "up_rate_pct": 46.5
+          "n": 42,
+          "median_return_pct": -0.1869,
+          "median_abs_move_pct": 1.0863,
+          "up_rate_pct": 45.2
         }
       },
-      "median_volume_ratio_60m": 2.3364,
-      "volume_ratio_n": 43,
-      "median_range_expansion_60m": 2.011,
-      "range_expansion_n": 43,
+      "median_volume_ratio_60m": 2.3505,
+      "volume_ratio_n": 42,
+      "median_range_expansion_60m": 2.0364,
+      "range_expansion_n": 42,
       "observed_rank": 1
     },
     {
@@ -72,33 +72,33 @@
         "15": {
           "n": 42,
           "median_return_pct": -0.0184,
-          "median_abs_move_pct": 0.2785,
+          "median_abs_move_pct": 0.2938,
           "up_rate_pct": 47.6
         },
         "30": {
           "n": 42,
           "median_return_pct": 0.0126,
-          "median_abs_move_pct": 0.2734,
+          "median_abs_move_pct": 0.2759,
           "up_rate_pct": 50.0
         },
         "60": {
           "n": 42,
           "median_return_pct": -0.0253,
-          "median_abs_move_pct": 0.3305,
+          "median_abs_move_pct": 0.3566,
           "up_rate_pct": 47.6
         },
         "120": {
           "n": 42,
           "median_return_pct": 0.0528,
-          "median_abs_move_pct": 0.5302,
+          "median_abs_move_pct": 0.5915,
           "up_rate_pct": 54.8
         }
       },
       "median_volume_ratio_60m": 1.051,
       "volume_ratio_n": 42,
-      "median_range_expansion_60m": 0.9192,
+      "median_range_expansion_60m": 0.9317,
       "range_expansion_n": 42,
-      "observed_rank": 7
+      "observed_rank": 4
     },
     {
       "key": "london",
@@ -131,11 +131,11 @@
           "up_rate_pct": 47.6
         }
       },
-      "median_volume_ratio_60m": 1.1355,
-      "volume_ratio_n": 42,
-      "median_range_expansion_60m": 1.1056,
-      "range_expansion_n": 42,
-      "observed_rank": 4
+      "median_volume_ratio_60m": 1.1744,
+      "volume_ratio_n": 41,
+      "median_range_expansion_60m": 1.085,
+      "range_expansion_n": 41,
+      "observed_rank": 5
     },
     {
       "key": "tokyo",
@@ -145,8 +145,8 @@
       "horizons": {
         "15": {
           "n": 42,
-          "median_return_pct": -0.0633,
-          "median_abs_move_pct": 0.1832,
+          "median_return_pct": -0.0765,
+          "median_abs_move_pct": 0.195,
           "up_rate_pct": 40.5
         },
         "30": {
@@ -168,11 +168,11 @@
           "up_rate_pct": 47.6
         }
       },
-      "median_volume_ratio_60m": 0.8516,
+      "median_volume_ratio_60m": 0.8236,
       "volume_ratio_n": 42,
-      "median_range_expansion_60m": 0.9265,
+      "median_range_expansion_60m": 0.9138,
       "range_expansion_n": 42,
-      "observed_rank": 6
+      "observed_rank": 7
     },
     {
       "key": "hong-kong",
@@ -195,7 +195,7 @@
         "60": {
           "n": 42,
           "median_return_pct": 0.0122,
-          "median_abs_move_pct": 0.3902,
+          "median_abs_move_pct": 0.3862,
           "up_rate_pct": 50.0
         },
         "120": {
@@ -207,7 +207,7 @@
       },
       "median_volume_ratio_60m": 1.064,
       "volume_ratio_n": 42,
-      "median_range_expansion_60m": 1.1603,
+      "median_range_expansion_60m": 1.13,
       "range_expansion_n": 42,
       "observed_rank": 2
     },
@@ -242,11 +242,11 @@
           "up_rate_pct": 47.6
         }
       },
-      "median_volume_ratio_60m": 1.1355,
-      "volume_ratio_n": 42,
-      "median_range_expansion_60m": 1.1056,
-      "range_expansion_n": 42,
-      "observed_rank": 4
+      "median_volume_ratio_60m": 1.1744,
+      "volume_ratio_n": 41,
+      "median_range_expansion_60m": 1.085,
+      "range_expansion_n": 41,
+      "observed_rank": 5
     },
     {
       "key": "sydney",
@@ -256,32 +256,32 @@
       "horizons": {
         "15": {
           "n": 42,
-          "median_return_pct": 0.0128,
-          "median_abs_move_pct": 0.2785,
-          "up_rate_pct": 50.0
+          "median_return_pct": -0.0184,
+          "median_abs_move_pct": 0.2938,
+          "up_rate_pct": 47.6
         },
         "30": {
           "n": 42,
-          "median_return_pct": 0.0534,
-          "median_abs_move_pct": 0.2759,
-          "up_rate_pct": 52.4
+          "median_return_pct": 0.0126,
+          "median_abs_move_pct": 0.2808,
+          "up_rate_pct": 50.0
         },
         "60": {
           "n": 42,
-          "median_return_pct": -0.0337,
-          "median_abs_move_pct": 0.3566,
+          "median_return_pct": -0.0442,
+          "median_abs_move_pct": 0.3694,
           "up_rate_pct": 45.2
         },
         "120": {
           "n": 42,
           "median_return_pct": 0.0528,
-          "median_abs_move_pct": 0.5302,
+          "median_abs_move_pct": 0.5915,
           "up_rate_pct": 54.8
         }
       },
       "median_volume_ratio_60m": 1.051,
       "volume_ratio_n": 42,
-      "median_range_expansion_60m": 0.9192,
+      "median_range_expansion_60m": 0.9317,
       "range_expansion_n": 42,
       "observed_rank": 3
     }
